@@ -1,60 +1,64 @@
 # 👋 ¡Hola! Soy Bryan Suárez
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=008080&center=true&vCenter=true&width=900&lines=Full-Stack+%26+AI+Engineer;Forward+Deployed+%C2%B7+Digital+Operations;Del+problema+en+el+mostrador+a+la+soluci%C3%B3n+en+producci%C3%B3n;Full-Stack+%C2%B7+IA+aplicada+%C2%B7+Automatizaci%C3%B3n;E-commerce+%C2%B7+Marketplaces+%C2%B7+Operaciones+digitales)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=008080&center=true&vCenter=true&width=900&lines=Full-Stack+%26+AI+Engineer;Forward+Deployed+%C2%B7+Digital+Operations;IA+aplicada+%C2%B7+LLMs+locales+%C2%B7+Agentes;Integraciones+de+APIs+%C2%B7+ERP+%C2%B7+E-commerce;Automatizaci%C3%B3n+de+procesos+en+producci%C3%B3n)](https://git.io/typing-svg)
 
 ### Full-Stack & AI Engineer · Forward Deployed · Digital Operations
 
-> **Llevo la tecnología a donde ocurre el negocio.**
+> **Ingeniería de software e IA aplicada directamente a la operación del negocio.**
 
-No trabajo desde afuera esperando tickets: estoy **dentro de la operación**. Veo el problema 
-en el mostrador, en la bodega o en la reseña del cliente, construyo la solución completa con 
-código e IA, la pongo en producción y enseño al equipo a usarla. Hoy lo hago para **Perro Loco**, 
-cadena chilena de pet shops con 13 sucursales.
+Ingeniero full-stack con enfoque en IA aplicada, integración de sistemas y automatización de procesos. 
+Trabajo embebido en la operación (modelo *Forward Deployed*): levanto requerimientos en terreno, 
+diseño la arquitectura, desarrollo la solución de extremo a extremo, la despliego en producción y 
+capacito a los usuarios finales.
 
-📍 Coquimbo, Chile · Disponible para trabajo remoto, project-based o híbrido en LATAM y el extranjero
+Actualmente lidero la tecnología y las operaciones digitales de **Perro Loco**, cadena chilena de 
+pet shops con **14 sucursales**, integrando ERP (Bsale), e-commerce (Shopify), marketplaces y 
+modelos de IA en la nube y locales.
+
+📍 Coquimbo, Chile · Disponible para roles remotos, híbridos o por proyecto en LATAM, España y EE.UU.
 
 ---
 
-## 🧭 Lo que hago
+## 🧭 Áreas de especialización
 
-| 🛠️ Construyo | 🤖 Automatizo con IA | 🌐 Opero lo digital |
+| 🛠️ Ingeniería de software | 🤖 IA aplicada y automatización | 🌐 Operaciones digitales |
 | :--- | :--- | :--- |
-| E-commerce en Shopify y apps full-stack con React, Next.js, Node.js, Python y Supabase. | Agentes de IA internos y flujos con n8n que eliminan trabajo manual. | Marketplaces: Mercado Libre, Falabella, Walmart, PedidosYa y Uber Eats. |
-| Integraciones entre sistemas: Bsale (ERP), Shopify, Mercado Libre, PedidosYa, Google y Telegram. | Enseño a la empresa a automatizarse **con seguridad**: credenciales, datos de clientes y permisos. | Perfiles de Google Business de cada sucursal y reputación online. |
-| Herramientas internas que corren solas todo el día en las sucursales. | Acompaño a cada área **de la mano** hasta que usa los agentes por su cuenta. | Redes sociales, alianzas digitales con marcas de marketing y soporte técnico. |
+| Desarrollo full-stack con React, Next.js, TypeScript, Node.js, Python y Supabase/PostgreSQL. | Agentes de IA internos y flujos automatizados con n8n para reducir procesos manuales. | Gestión de canales de venta: Mercado Libre, Falabella, Walmart, PedidosYa y Uber Eats. |
+| Integración de sistemas vía REST y GraphQL: ERP Bsale, Shopify, Mercado Libre, PedidosYa, Google Workspace y Telegram. | Implementación de **LLMs locales** (Qwen 3.8, GLM, Gemma, DeepSeek) para procesar datos internos sin enviarlos a servicios externos. | Google Business Profile multi-local, gestión de reputación online y redes sociales. |
+| Servicios de escritorio y procesos desatendidos 24/7 desplegados en sucursales. | Adopción de IA en la empresa: políticas de uso seguro (credenciales, datos personales y permisos) y capacitación por área. | Alianzas digitales con marcas y soporte técnico a las 14 sucursales. |
 
-**Por qué esta mezcla importa:** como opero los canales de venta y hablo con las sucursales, 
-sé qué problema vale la pena resolver antes de escribir una línea de código.
+**Valor diferencial:** al operar los canales de venta y trabajar junto a las sucursales, priorizo 
+los desarrollos según su impacto real en la operación antes de escribir código.
 
 ---
 
 ## 📁 Proyectos
 
-**Para Perro Loco** (en producción, salvo los marcados como en construcción)
+**Perro Loco** (en producción, salvo los indicados)
 
-| Proyecto | Qué resuelve | Stack | Enlaces |
+| Proyecto | Descripción | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
-| 🐾 **Shopify Perro Loco** | Migración e integración de un ecommerce a Shopify: theming en Liquid y automatización vía Shopify Admin GraphQL API. | Shopify (Liquid), GraphQL, Python | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <a href="https://perro-loco.cl/" target="_blank"><img src="https://img.shields.io/badge/Sitio_en_vivo-008080?style=flat-square&logo=shopify&logoColor=white" alt="Sitio en vivo" /></a> |
-| ⭐ **Encuesta QR y panel de calificaciones** | Cada boleta de Bsale lleva un QR que abre una encuesta propia dentro de Shopify. Las respuestas se guardan en Google Sheets vía Apps Script, alertan por correo las notas bajas, marcan respuestas sospechosas y alimentan un panel por sucursal en Looker Studio. | Shopify (Liquid), Google Apps Script, Google Sheets, Looker Studio | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <a href="https://perro-loco.cl/pages/encuesta" target="_blank"><img src="https://img.shields.io/badge/Ver_encuesta-008080?style=flat-square&logo=shopify&logoColor=white" alt="Ver encuesta" /></a> |
-| 🔄 **StockSync v3** | Sincroniza el stock de Bsale con PedidosYa para cada sucursal y genera informes de reposición (PDF/Excel). Tercera versión, con autenticación y base de datos en Supabase y tests automatizados. | Next.js, React, TypeScript, Supabase, Zod, Vitest | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <img src="https://img.shields.io/badge/Fase_final-brightgreen?style=flat-square" alt="Fase final" /> |
-| 🖨️ **Monitor multisucursal (Impresor Automático)** | Estación de impresión que corre todo el día en cada sucursal: lee el contenido de cada PDF en Google Drive, decide la impresora (térmica, POS o carta), detecta el transportista y avisa por Telegram con el nombre de la sucursal. Compilado como ejecutable de escritorio. | Python, Google Drive API, Telegram, PyInstaller | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> |
-| 🚚 **Monitor de Despacho (bot de Telegram)** | La despachadora envía la boleta, factura o guía de Bsale a un grupo de Telegram; el bot pide los datos que faltan (cliente, nota, día), los estampa en el PDF, lo registra en una planilla y lo deja listo para que la PC de bodega lo imprima. | Python, Telegram Bot API, Google Drive y Sheets API, PyInstaller | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> |
-| 🧾 **Panel de Auditoría de Facturas** | App interna que usa IA para extraer datos de facturas de proveedor y cruzarlos automáticamente contra Bsale, mostrando un semáforo de coincidencias por producto. | Next.js, TypeScript, IA (extracción de documentos) | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> |
-| 📲 **QR Registro App** | Web App completa para registro y validación de clientes por medio de códigos QR, integrada con Bsale API y Google Sheets (vía Google Apps Script). | Next.js (App Router), TypeScript, TailwindCSS | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <a href="https://qrregistro-perroloco.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Demo-008080?style=flat-square&logo=vercel&logoColor=white" alt="Demo" /></a> |
-| 📦 **Mercadostock** 🚧 | Integración vía API para sincronizar stock en tiempo real, compatible con multi-bodega de Mercado Libre y multi-sucursal en Bsale (CRM/ERP). *En construcción.* | Node.js, API REST | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <img src="https://img.shields.io/badge/En_construcción-yellow?style=flat-square" alt="En construcción" /> |
+| 🐾 **E-commerce Shopify** | Migración de WordPress a Shopify con tema a medida en Liquid y sincronización de precios y stock contra el ERP Bsale mediante scripts en Python y Shopify Admin GraphQL API. | Shopify (Liquid), GraphQL, Python | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <a href="https://perro-loco.cl/" target="_blank"><img src="https://img.shields.io/badge/Sitio_en_vivo-008080?style=flat-square&logo=shopify&logoColor=white" alt="Sitio en vivo" /></a> |
+| ⭐ **Encuesta QR y panel de calificaciones** | Encuesta de satisfacción accesible desde un QR impreso en cada boleta. Persistencia en Google Sheets vía Apps Script, alertas automáticas ante calificaciones bajas, detección de respuestas sospechosas y dashboard por sucursal en Looker Studio con reporte semanal a gerencia. | Shopify (Liquid), Google Apps Script, Google Sheets, Looker Studio | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <a href="https://perro-loco.cl/pages/encuesta" target="_blank"><img src="https://img.shields.io/badge/Ver_encuesta-008080?style=flat-square&logo=shopify&logoColor=white" alt="Ver encuesta" /></a> |
+| 🧾 **Auditoría de facturas con IA** | Extracción de datos de facturas de proveedores con IA y conciliación automática contra el ERP, con indicador de coincidencia por producto. Capacidad de revisión de 10 a 50 facturas por jornada (5x). | Next.js, TypeScript, IA (extracción de documentos) | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> |
+| 📲 **QR Registro App** | Web app de registro y validación de clientes mediante códigos QR, integrada con Bsale API y Google Sheets (Apps Script). | Next.js (App Router), TypeScript, TailwindCSS | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <a href="https://qrregistro-perroloco.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/En_producción-008080?style=flat-square&logo=vercel&logoColor=white" alt="En producción" /></a> |
+| 🔄 **StockSync v3** | Sincronización de stock entre Bsale y PedidosYa por sucursal, con autenticación, persistencia en Supabase, generación de informes de reposición (PDF/Excel) y suite de tests automatizados. | Next.js, React, TypeScript, Supabase, Zod, Vitest | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <img src="https://img.shields.io/badge/Fase_final-brightgreen?style=flat-square" alt="Fase final" /> |
+| 🖨️ **Monitor de impresión multisucursal** | Servicio de escritorio desatendido 24/7 que monitorea Google Drive, clasifica cada PDF por su contenido, lo enruta a la impresora correspondiente (térmica, POS o carta), identifica el transportista y notifica por Telegram. | Python, Google Drive API, Telegram Bot API, PyInstaller | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> |
+| 🚚 **Bot de despachos (Telegram)** | Bot conversacional que recibe documentos tributarios de Bsale, solicita los datos faltantes, los incrusta en el PDF, registra cada despacho en Google Sheets y lo envía a la cola de impresión de bodega. | Python, Telegram Bot API, Google Drive y Sheets API, PyInstaller | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> |
+| 📦 **Mercadostock** 🚧 | Sincronización de stock en tiempo real entre Bsale multi-sucursal y Mercado Libre multi-bodega vía API. | Node.js, REST APIs | <img src="https://img.shields.io/badge/Código_Privado-orange?style=flat-square&logo=github&logoColor=white" alt="Código Privado" /> <img src="https://img.shields.io/badge/En_desarrollo-yellow?style=flat-square" alt="En desarrollo" /> |
 
 **Proyectos personales**
 
 | Proyecto | Descripción | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
-| 🌦️ **SportWeather** | App de clima orientada a actividades deportivas, con autenticación, RLS y manejo optimizado de caché. | React, TypeScript, Supabase | <a href="https://github.com/bryansuarezdev/sportweather" target="_blank"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> <a href="https://sportweather.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo-008080?style=flat-square&logo=vercel&logoColor=white" alt="Demo" /></a> |
-| 🏦 **Bank Modern App** | Landing page moderna de banco fintech con enfoque en diseño UX premium y arquitectura de componentes. | React, Vite | <a href="https://github.com/bryansuarezdev/bank-modern-app" target="_blank"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> <a href="https://portfolio-test-b-modern-app.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo-008080?style=flat-square&logo=vercel&logoColor=white" alt="Demo" /></a> |
+| 🌦️ **SportWeather** | App de clima orientada a actividades deportivas, con autenticación, Row Level Security y caché optimizada. | React, TypeScript, Supabase | <a href="https://github.com/bryansuarezdev/sportweather" target="_blank"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> <a href="https://sportweather.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo-008080?style=flat-square&logo=vercel&logoColor=white" alt="Demo" /></a> |
+| 🏦 **Bank Modern App** | Landing page fintech con arquitectura de componentes y foco en UX. | React, Vite | <a href="https://github.com/bryansuarezdev/bank-modern-app" target="_blank"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> <a href="https://portfolio-test-b-modern-app.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo-008080?style=flat-square&logo=vercel&logoColor=white" alt="Demo" /></a> |
 
 ---
 
 ## 🛠️ Stack
 
-**Frontend & Frameworks**
+**Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -69,23 +73,25 @@ sé qué problema vale la pena resolver antes de escribir una línea de código.
 **Backend, datos e integraciones**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-0096D6?style=for-the-badge&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
-**Herramientas & Automatización**
+**Herramientas y despliegue**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-**IA y desarrollo agéntico**
+**IA: desarrollo agéntico**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex_CLI-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -95,8 +101,14 @@ sé qué problema vale la pena resolver antes de escribir una línea de código.
 ![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-FF6B6B?style=for-the-badge)
 ![Grok Bot](https://img.shields.io/badge/Grok_Bot-000000?style=for-the-badge&logo=x&logoColor=white)
 ![OpenClaw](https://img.shields.io/badge/OpenClaw-0EA5E9?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Spec--Driven Development](https://img.shields.io/badge/Spec--Driven_Development-008080?style=for-the-badge)
+
+**IA: modelos locales (open-weight)**
+
+![Qwen](https://img.shields.io/badge/Qwen_3.8-615CED?style=for-the-badge)
+![GLM](https://img.shields.io/badge/GLM-1F63F2?style=for-the-badge)
+![Gemma](https://img.shields.io/badge/Gemma-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge)
 
 **Plataformas que opero**
 
@@ -106,22 +118,23 @@ sé qué problema vale la pena resolver antes de escribir una línea de código.
 ![PedidosYa](https://img.shields.io/badge/PedidosYa-FA0050?style=for-the-badge&logoColor=white)
 ![Uber Eats](https://img.shields.io/badge/Uber_Eats-06C167?style=for-the-badge&logo=ubereats&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Google Business](https://img.shields.io/badge/Google_Business-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google Business](https://img.shields.io/badge/Google_Business_Profile-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Social Media](https://img.shields.io/badge/Redes_Sociales-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![Customer Engagement](https://img.shields.io/badge/Atención_al_cliente-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
 ---
 
-## 🧱 Cómo trabajo
+## 🧱 Metodología
 
-- 📍 **Primero el terreno**: entiendo el problema donde ocurre (sucursal, bodega, cliente) antes de proponer software.
-- 📐 **Spec-Driven Development**: defino especificaciones antes de implementar, para que los agentes de IA 
-  generen código alineado con la arquitectura.
-- 🤝 **Flujos agénticos**: orquesto Claude Code, Codex, Antigravity CLI, OpenCode, Pi Agent, Hermes Agent y 
-  OpenClaw para investigar, planificar e implementar.
-- 🔐 **Seguridad por defecto**: las credenciales y los datos de clientes nunca salen de donde deben estar.
-- 🔍 **Revisión humana siempre**: la IA acelera; las decisiones de arquitectura y la validación del código las hago yo.
-- 🧹 **Código limpio y documentado** (DRY, SOLID, KISS) para que otros puedan mantenerlo.
+- 📍 **Levantamiento en terreno**: los requerimientos se definen a partir de la operación real (sucursal, bodega, cliente).
+- 📐 **Spec-Driven Development**: especificaciones y contratos antes de implementar, para que los agentes de IA 
+  generen código consistente con la arquitectura.
+- 🤝 **Flujos agénticos**: orquestación de Claude Code, Codex, Antigravity CLI, OpenCode, Pi Agent, Hermes Agent y 
+  OpenClaw en investigación, planificación e implementación.
+- 🖥️ **IA local cuando los datos lo requieren**: modelos open-weight ejecutados en infraestructura propia para 
+  procesar información sensible sin enviarla a terceros.
+- 🔐 **Seguridad por diseño**: gestión de credenciales, protección de datos personales y principio de mínimo privilegio.
+- 🔍 **Validación humana**: la IA acelera el desarrollo; las decisiones de arquitectura y la revisión de código son mías.
+- 🧹 **Código limpio y documentado** (DRY, SOLID, KISS), mantenible por terceros.
 
 ---
 
