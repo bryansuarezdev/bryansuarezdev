@@ -1,14 +1,17 @@
 # 👋 ¡Hola! Soy Bryan Suárez
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=008080&center=true&vCenter=true&width=900&lines=Full-Stack+Developer+%7C+Digital+Operations;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Supabase;Integraciones+de+APIs+%2B+automatizaci%C3%B3n;Desarrollo+asistido+por+IA+%2B+Spec-Driven+Development)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=008080&center=true&vCenter=true&width=900&lines=Full-Stack+%26+AI+Engineer;Forward+Deployed+Engineer%3A+construyo+dentro+de+la+operaci%C3%B3n;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+Supabase;Integraciones+de+APIs+%2B+agentes+de+IA+%2B+automatizaci%C3%B3n;Marketplaces+%C2%B7+Reputaci%C3%B3n+online+%C2%B7+Redes+sociales)](https://git.io/typing-svg)
 
-### Full-Stack Developer & Digital Operations Specialist
+### Full-Stack & AI Engineer · Forward Deployed · Digital Operations
 
-Desarrollador full-stack con un perfil dual: combino el desarrollo de plataformas e-commerce 
-e integraciones a medida con la gestión de operaciones digitales y reputación online de marcas 
-con presencia nacional. Construyo desde el front-end (React/Next.js) hasta el backend 
-(Node.js, APIs REST, bases de datos), con foco en integraciones entre sistemas 
-(Bsale, Shopify, Mercado Libre, PedidosYa) que resuelven problemas operativos reales.
+Trabajo **dentro de la operación** de la empresa: detecto los problemas en terreno 
+(boletas que no se imprimen, stock descuadrado entre canales, quejas de clientes) y entrego 
+la solución completa, desde el front-end (React/Next.js) hasta el backend (Node.js, Python, 
+APIs REST, Supabase), integrando sistemas como Bsale, Shopify, Mercado Libre y PedidosYa.
+
+Además llevo el lado comercial y digital: marketplaces, perfiles de Google, redes sociales, 
+alianzas con marcas y soporte técnico. Y acompaño a la empresa a adoptar **agentes de IA y 
+automatización de forma segura**, enseñando al equipo y llevándolo de la mano.
 
 📍 Coquimbo, Chile · Disponible para trabajo remoto, project-based o híbrido en LATAM
 
@@ -70,24 +73,34 @@ Integro agentes de IA y flujos de automatización en el ciclo de desarrollo y op
   Pi Agent (pi.dev), Hermes Agent, Grok Bot y OpenClaw para research, planificación e implementación en proyectos reales.
 - ⚡ **Automatización empresarial con n8n**: diseño e implementación de flujos automatizados para maximizar la 
   rapidez operativa, conectar servicios y reducir tareas manuales en la empresa.
-- 👥 **Capacitación interna**: entrenamiento y acompañamiento al equipo de la empresa para adoptar, 
-  comprender y operar agentes de IA de forma segura y productiva.
+- 👥 **Adopción de IA en la empresa**: enseño al equipo a automatizar sus tareas con seguridad 
+  (manejo de credenciales, datos de clientes y permisos), implemento agentes internos y 
+  acompaño a cada área de la mano hasta que los usan solos.
 - 🔍 **Revisión humana siempre**: la IA acelera la escritura y los procesos, las decisiones de arquitectura 
   y la validación del código las hago yo.
 
 ---
 
-## 🌐 Community & Reputation Management
+## 🌐 Operaciones digitales, marketplaces y reputación
 
+![Mercado Libre](https://img.shields.io/badge/Mercado_Libre-FFE600?style=for-the-badge&logo=mercadopago&logoColor=black)
+![Falabella](https://img.shields.io/badge/Falabella-AAD500?style=for-the-badge&logoColor=white)
+![PedidosYa](https://img.shields.io/badge/PedidosYa-FA0050?style=for-the-badge&logoColor=white)
+![Uber Eats](https://img.shields.io/badge/Uber_Eats-06C167?style=for-the-badge&logo=ubereats&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Google Business](https://img.shields.io/badge/Google_Business-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Marketplaces](https://img.shields.io/badge/Marketplace_Operations-FF6900?style=for-the-badge&logo=shopify&logoColor=white)
-![Social Media](https://img.shields.io/badge/Social_Media-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![Content Management](https://img.shields.io/badge/Content_Management-008080?style=for-the-badge&logo=wordpress&logoColor=white)
-![Customer Engagement](https://img.shields.io/badge/Customer_Engagement-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Social Media](https://img.shields.io/badge/Redes_Sociales-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+![Customer Engagement](https://img.shields.io/badge/Atención_al_cliente-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
-Gestión integral de presencia digital y reputación online en marketplaces, perfiles 
-multi-local de Google Business y redes sociales. Foco en desescalado de feedback negativo, 
-análisis de causas raíz y construcción de percepción positiva en nichos sensibles.
+- 🛒 **Marketplaces**: gestión de catálogo, stock y publicaciones en Mercado Libre, Falabella, 
+  PedidosYa y Uber Eats, resolviendo inconsistencias entre canales y el ERP.
+- 📍 **Perfiles de Google Business multi-local**: información, reseñas y reputación de cada sucursal.
+- 📣 **Redes sociales**: manejo de las cuentas de la marca y su contenido.
+- 🤝 **Alianzas con marcas**: establezco conexiones digitales con marcas y agencias de marketing 
+  para aumentar la visibilidad de la empresa.
+- ⭐ **Reputación online**: desescalado de feedback negativo, análisis de causas raíz y 
+  construcción de percepción positiva en nichos sensibles.
+- 🛠️ **Soporte técnico**: soy el punto de apoyo tecnológico de las sucursales y del equipo.
 
 ---
 
@@ -96,14 +109,13 @@ análisis de causas raíz y construcción de percepción positiva en nichos sens
 Actualmente desarrollo el e-commerce y gestiono las operaciones digitales de **Perro Loco**, 
 cadena nacional chilena de Pet Shops con 13 sucursales:
 
-- 💻 **Desarrollo web** del e-commerce con React, Next.js y TypeScript.
-- 🌐 **Gestión de reputación online** en perfiles de Google Business multi-local, 
-  redes sociales propias y marketplaces.
-- ⚙️ **Automatización** de procesos operativos mediante software propio que aborda 
-  causas raíz detrás de quejas recurrentes.
-- 🤖 **Adopción de IA & n8n**: implementación de agentes autónomos y flujos de automatización, capacitando internamente al equipo para multiplicar la velocidad y productividad operativa.
-- 📦 **Operaciones en marketplaces**: gestión de stock, catálogos y resolución de 
-  inconsistencias entre sistemas.
+- 💻 **Desarrollo** del e-commerce en Shopify y de herramientas internas (monitores de impresión, 
+  bot de despachos, encuesta QR, sincronización de stock).
+- 🛒 **Marketplaces**: Mercado Libre, Falabella, PedidosYa y Uber Eats.
+- 🌐 **Reputación y presencia digital**: perfiles de Google, redes sociales y alianzas con marcas.
+- 🤖 **Adopción de IA & n8n**: agentes internos y automatizaciones seguras, capacitando al equipo 
+  y acompañándolo de la mano.
+- 🛠️ **Soporte técnico** a las 13 sucursales.
 
 ---
 
