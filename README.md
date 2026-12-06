@@ -1,8 +1,8 @@
 # 👋 ¡Hola! Soy Bryan Suárez
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=008080&center=true&vCenter=true&width=900&lines=Forward+Deployed+AI+Engineer;Del+problema+en+el+mostrador+a+la+soluci%C3%B3n+en+producci%C3%B3n;Full-Stack+%C2%B7+IA+aplicada+%C2%B7+Automatizaci%C3%B3n;E-commerce+%C2%B7+Marketplaces+%C2%B7+Operaciones+digitales)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=008080&center=true&vCenter=true&width=900&lines=Full-Stack+%26+AI+Engineer;Forward+Deployed+%C2%B7+Digital+Operations;Del+problema+en+el+mostrador+a+la+soluci%C3%B3n+en+producci%C3%B3n;Full-Stack+%C2%B7+IA+aplicada+%C2%B7+Automatizaci%C3%B3n;E-commerce+%C2%B7+Marketplaces+%C2%B7+Operaciones+digitales)](https://git.io/typing-svg)
 
-### Forward Deployed AI Engineer · Full-Stack · Automatización · Operaciones digitales
+### Full-Stack & AI Engineer · Forward Deployed · Digital Operations
 
 > **Llevo la tecnología a donde ocurre el negocio.**
 
