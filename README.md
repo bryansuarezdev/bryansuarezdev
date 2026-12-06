@@ -85,6 +85,7 @@ Integro agentes de IA y flujos de automatización en el ciclo de desarrollo y op
 
 ![Mercado Libre](https://img.shields.io/badge/Mercado_Libre-FFE600?style=for-the-badge&logo=mercadopago&logoColor=black)
 ![Falabella](https://img.shields.io/badge/Falabella-AAD500?style=for-the-badge&logoColor=white)
+![Walmart](https://img.shields.io/badge/Walmart-0071CE?style=for-the-badge&logo=walmart&logoColor=white)
 ![PedidosYa](https://img.shields.io/badge/PedidosYa-FA0050?style=for-the-badge&logoColor=white)
 ![Uber Eats](https://img.shields.io/badge/Uber_Eats-06C167?style=for-the-badge&logo=ubereats&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
@@ -93,7 +94,7 @@ Integro agentes de IA y flujos de automatización en el ciclo de desarrollo y op
 ![Customer Engagement](https://img.shields.io/badge/Atención_al_cliente-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
 - 🛒 **Marketplaces**: gestión de catálogo, stock y publicaciones en Mercado Libre, Falabella, 
-  PedidosYa y Uber Eats, resolviendo inconsistencias entre canales y el ERP.
+  Walmart, PedidosYa y Uber Eats, resolviendo inconsistencias entre canales y el ERP.
 - 📍 **Perfiles de Google Business multi-local**: información, reseñas y reputación de cada sucursal.
 - 📣 **Redes sociales**: manejo de las cuentas de la marca y su contenido.
 - 🤝 **Alianzas con marcas**: establezco conexiones digitales con marcas y agencias de marketing 
@@ -111,7 +112,7 @@ cadena nacional chilena de Pet Shops con 13 sucursales:
 
 - 💻 **Desarrollo** del e-commerce en Shopify y de herramientas internas (monitores de impresión, 
   bot de despachos, encuesta QR, sincronización de stock).
-- 🛒 **Marketplaces**: Mercado Libre, Falabella, PedidosYa y Uber Eats.
+- 🛒 **Marketplaces**: Mercado Libre, Falabella, Walmart, PedidosYa y Uber Eats.
 - 🌐 **Reputación y presencia digital**: perfiles de Google, redes sociales y alianzas con marcas.
 - 🤖 **Adopción de IA & n8n**: agentes internos y automatizaciones seguras, capacitando al equipo 
   y acompañándolo de la mano.
